@@ -82,7 +82,6 @@ Data resets when the server restarts.
 
 ## Group Members
 
-Names of all group members here.
 Anyankor Samuel
 
 ## Project
