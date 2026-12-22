@@ -1,5 +1,5 @@
 // Creating a student data storage
-const students = [      // students is an array containing studentb records.
+const students = [      // In-Memory Data: students is an array containing student records.
     {
         id: 1, 
         name: "John Mensah",
